@@ -17,9 +17,9 @@ android {
     signingConfigs {
         release {
             storeFile file("../keystore/qishu-release.jks")
-            storePassword System.getenv("KS_STORE_PASS") ?: "qishu12345"
+            storePassword System.getenv("KS_STORE_PASS") ?:""
             keyAlias "qishu"
-            keyPassword System.getenv("KS_KEY_PASS") ?: "qishu12345"
+            keyPassword System.getenv("KS_KEY_PASS") ?:""
         }
     }
 
