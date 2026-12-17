@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_deep">#1F4B55</color>
+    <color name="brand_teal">#2F6F7A</color>
+    <color name="accent">#5EC8C0</color>
+    <color name="bg">#F4F7F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="nav_bg">#FAFCFC</color>
+    <color name="text_primary">#22313A</color>
+    <color name="text_secondary">#6B7C87</color>
+    <color name="divider">#E3E9EC</color>
+    <color name="chip_bg">#E6F1F2</color>
+    <color name="send_bg">#9FB6C2</color>
+</resources>
